@@ -1,0 +1,5 @@
+decir ¡Jo, jo, jo! ¡Feliz Navidad, equipo! Aquí va un villancico de EYEKON.
+pantalla FELIZ NAVIDAD
+pitar 659 220; pitar 659 220; pitar 659 480; pitar 659 220; pitar 659 220; pitar 659 480; pitar 659 220; pitar 784 220; pitar 523 350; pitar 587 90; pitar 659 1000; pitar 698 220; pitar 698 220; pitar 698 350; pitar 698 90; pitar 698 220; pitar 659 220; pitar 659 220; pitar 659 90; pitar 659 90; pitar 659 220; pitar 587 220; pitar 587 220; pitar 659 220; pitar 587 480; pitar 784 480; pitar 659 220; pitar 659 220; pitar 659 480; pitar 659 220; pitar 659 220; pitar 659 480; pitar 659 220; pitar 784 220; pitar 523 350; pitar 587 90; pitar 659 1000; pitar 698 220; pitar 698 220; pitar 698 350; pitar 698 90; pitar 698 220; pitar 659 220; pitar 659 220; pitar 659 90; pitar 659 90; pitar 784 220; pitar 784 220; pitar 698 220; pitar 587 220; pitar 523 1000
+esperar 0.2; guinar; celebrar 5
+decir ¡Feliz Navidad y próspero año nuevo!

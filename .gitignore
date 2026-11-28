@@ -1,0 +1,6 @@
+node_modules/
+clave.txt
+.env
+*.log
+tts-cache/
+.DS_Store

@@ -1,0 +1,7 @@
+decir ¡Somos campeones! ¡El equipo de EYEKON es el mejor! ¡Campeones, campeones!
+celebrar 12
+pitar 523 85; pitar 659 85; pitar 784 85; pitar 1047 315; pitar 784 85; pitar 1047 545; pitar 880 142; pitar 698 60; pitar 880 85; pitar 1047 85; pitar 1175 430; pitar 988 85; pitar 784 85; pitar 988 85; pitar 1175 85; pitar 1319 430; pitar 1047 85; pitar 1175 85; pitar 1319 85; pitar 1175 85; pitar 1047 85; pitar 784 85; pitar 659 85; pitar 784 85; pitar 1047 890
+decir ¡Hip, hip, hurra! ¡Hip, hip, hurra! ¡Hip, hip, hurraaa!
+repetir 2: pitar 659 120; pitar 659 120; pitar 1047 350; esperar 0.15
+pitar 659 120; pitar 659 120; pitar 1047 200; pitar 1319 200; pitar 1568 600
+guinar; celebrar 6

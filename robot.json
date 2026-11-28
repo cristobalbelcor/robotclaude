@@ -1,0 +1,7 @@
+{
+  "nombre": "EYEKON",
+  "motor_izq": "A",
+  "motor_der": "D",
+  "diametro_rueda_cm": 5.6,
+  "ancho_ejes_cm": 12
+}

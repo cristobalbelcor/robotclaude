@@ -1,0 +1,16 @@
+{
+  "name": "robotclaude",
+  "private": true,
+  "type": "module",
+  "optionalDependencies": {
+    "node-hid": "^3.4.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  },
+  "description": "Un robot LEGO EV3 que todo un equipo maneja desde el navegador, con Claude, control remoto, terminal y una cara que habla en el celular.",
+  "scripts": {
+    "start": "node server.mjs",
+    "hola": "node hola-mundo.mjs"
+  }
+}

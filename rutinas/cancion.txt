@@ -1,0 +1,7 @@
+decir ¡Soy EYEKON, robot de corazón! Con ruedas y sensores, canto mi canción. ¡Tirorí, tirorá, el equipo ganará! ¡Hip, hip, hurra! ¡Hip, hip, hurra! ¡Hip, hip, hurraaa!
+pantalla LA LA LA
+pitar 523 200; pitar 659 200; pitar 784 200; pitar 1047 400; esperar 0.1; pitar 784 200; pitar 1047 600; esperar 0.25; pitar 880 200; pitar 784 200; pitar 659 200; pitar 698 200; pitar 784 200; pitar 659 200; pitar 523 600
+esperar 0.3; celebrar 5
+repetir 2: pitar 659 120; pitar 659 120; pitar 1047 350; esperar 0.15
+pitar 659 120; pitar 659 120; pitar 1047 200; pitar 1319 200; pitar 1568 600
+guinar

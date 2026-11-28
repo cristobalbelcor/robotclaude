@@ -1,0 +1,5 @@
+decir ¡Hip, hip, hurra! ¡Hip, hip, hurra! ¡Hip, hip, hurraaa!
+celebrar 5
+repetir 2: pitar 659 120; pitar 659 120; pitar 1047 350; esperar 0.15
+pitar 659 120; pitar 659 120; pitar 1047 200; pitar 1319 200; pitar 1568 600
+guinar

@@ -1,0 +1,15 @@
+# Servidor puente (Raspberry Pi): publica la página del Mac dentro de la red Tailscale.
+# El Mac abre un túnel SSH inverso hacia esta máquina (puerto 8161) y socat lo expone en la IP de Tailscale.
+[Unit]
+Description=Puerta del robot: Tailscale :8160 -> túnel inverso desde el Mac (:8161)
+After=tailscaled.service network-online.target
+Wants=tailscaled.service
+
+[Service]
+ExecStart=/usr/bin/socat TCP-LISTEN:8160,bind=<IP_TAILSCALE_DE_LA_PI>,fork,reuseaddr TCP:127.0.0.1:8161
+Restart=always
+RestartSec=5
+MemoryMax=32M
+
+[Install]
+WantedBy=multi-user.target

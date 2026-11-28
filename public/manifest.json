@@ -1,0 +1,16 @@
+{
+  "name": "EYEKON robot",
+  "short_name": "EYEKON",
+  "start_url": "/?modo=voz",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/icono.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

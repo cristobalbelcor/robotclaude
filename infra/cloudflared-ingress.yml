@@ -1,0 +1,5 @@
+# Fragmento del túnel de Cloudflare en la Pi: un subdominio público hacia el túnel inverso.
+ingress:
+  - hostname: robot.tu-dominio.com
+    service: http://127.0.0.1:8161
+  - service: http_status:404

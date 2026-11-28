@@ -1,0 +1,3 @@
+decir ¡Hola equipo! Soy EYEKON, su robot.
+pitar 784 150; pitar 1047 300
+guinar
