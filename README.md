@@ -36,6 +36,25 @@ Lo construimos en un día para un evento de robótica con Claude.
 
 🎬 Video: [`media/robot-andando.mp4`](media/robot-andando.mp4)
 
+## Robot virtual: el simulador en que nos basamos
+
+Antes de tocar el robot real se puede practicar con su **gemelo en 3D en el navegador**. Para eso este repositorio incluye, como submódulo, **[spinecord](https://github.com/JairoTorregrosa/spinecord)** de **Jairo Torregrosa** (licencia MIT): la herramienta del workshop *Claude for Robotics* con la que Claude maneja un LEGO EV3 por MCP, y su simulador.
+
+```sh
+git clone --recurse-submodules https://github.com/cristobalbelcor/robotclaude
+# o, si ya lo clonaste:  git submodule update --init
+```
+
+Para dejarlo funcionando, abre un agente de código (Claude Code u otro) y pídele que siga su guía de instalación:
+
+```text
+Read simulador/spinecord/.claude/skills/setup-spinecord/SKILL.md and follow it.
+```
+
+Instala lo necesario (git, bun, el CLI `ant` y Claude Code), inicia sesión con los créditos de la organización y abre la vista 3D: le dices «avanza 30 cm y gira 90 grados a la izquierda» y el robot virtual se mueve. Trae mapas para practicar (sala, pista, slalom, laberinto, reparto, bodega) en `simulador/spinecord/deployments/orugas/worlds/`. Todos los detalles, en su [README](https://github.com/JairoTorregrosa/spinecord#readme).
+
+**Simulador y robot real:** spinecord conecta el EV3 por USB desde Chrome (WebHID) en la misma máquina. Este repositorio agrega lo que necesitábamos para el evento: que **todo un equipo** maneje el robot real **a distancia** (página compartida, control remoto, terminal, voz y cara). Puedes practicar en el gemelo de spinecord y llevar las mismas órdenes al robot real.
+
 ## Arquitectura
 
 ```
@@ -73,5 +92,10 @@ ANTHROPIC_PROFILE=<tu-perfil> node server.mjs      # o ANTHROPIC_API_KEY=…
 - Medidas y puertos del robot en `robot.json` (diámetro de rueda, distancia entre ruedas, motores izquierdo y derecho).
 - Variables: `PUERTO` (8160), `MODELO`, `PRESUPUESTO_USD` (tope de gasto por arranque), `EV3_RUTA` (`usb`, `/dev/hidrawN` o `/dev/cu.NOMBRE` por Bluetooth), `VOZ` (voz de `say`).
 - Prueba sin Claude: `node hola-mundo.mjs`.
+
+## Créditos
+
+- **[spinecord](https://github.com/JairoTorregrosa/spinecord)**, de Jairo Torregrosa: el simulador y la herramienta MCP del workshop *Claude for Robotics* (Claude Community), en `simulador/spinecord` (MIT).
+- Workshop *Claude for Robotics*, 28 de noviembre de 2026, Escuela Tecnológica Instituto Técnico Central.
 
 Seguridad: la página pide una clave de equipo, el robot tiene límites de velocidad y distancia por orden, PARAR (o Esc) frena todo para todos, y el control remoto frena solo si deja de recibir señal.

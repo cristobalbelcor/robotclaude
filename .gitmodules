@@ -1,0 +1,3 @@
+[submodule "simulador/spinecord"]
+	path = simulador/spinecord
+	url = https://github.com/JairoTorregrosa/spinecord
